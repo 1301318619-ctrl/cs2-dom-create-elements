@@ -13,7 +13,13 @@ function start() {
     // add the heading to the page
     document.body.appendChild(heading);
 
-    let name = prompt("what is your name?")
-    console.log("userName")
+    let userName = prompt("what is your name?");
+    console.log("userName");
 
+}
+
+function addName() {
+    console.log("Script started"); 
+
+    
 }
